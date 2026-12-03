@@ -1,5 +1,5 @@
 [project]
-name = "compstat"
+name = "SciXCompStat"
 version = "2.0.0"
 description = "Collection completeness statistics management"
 authors = [{ name = "Matthew Templeton", email = "matthew.templeton@cfa.harvard.edu"}]

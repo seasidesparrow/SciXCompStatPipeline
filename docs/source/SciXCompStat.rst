@@ -1,4 +1,4 @@
-SciXTEMPLATE package
+SciXCompStat package
 ====================
 
 Subpackages
@@ -7,24 +7,24 @@ Subpackages
 .. toctree::
    :maxdepth: 4
 
-   SciXTEMPLATE.API
-   SciXTEMPLATE.TEMPLATE
+   SciXCompStat.API
+   SciXCompStat.compstat
 
 Submodules
 ----------
 
-SciXTEMPLATE.config module
+SciXCompStat.config module
 --------------------------
 
-.. automodule:: SciXTEMPLATE.config
+.. automodule:: SciXCompStat.config
    :members:
    :undoc-members:
    :show-inheritance:
 
-SciXTEMPLATE.run module
+SciXCompStat.run module
 -----------------------
 
-.. automodule:: SciXTEMPLATE.run
+.. automodule:: SciXCompStat.run
    :members:
    :undoc-members:
    :show-inheritance:
@@ -32,7 +32,7 @@ SciXTEMPLATE.run module
 Module contents
 ---------------
 
-.. automodule:: SciXTEMPLATE
+.. automodule:: SciXCompStat
    :members:
    :undoc-members:
    :show-inheritance:

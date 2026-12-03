@@ -1,4 +1,4 @@
-SciXTEMPLATE.API package
+SciXCompStat.API package
 ========================
 
 Subpackages
@@ -7,23 +7,23 @@ Subpackages
 .. toctree::
    :maxdepth: 4
 
-   SciXTEMPLATE.API.grpc_modules
+   SciXCompStat.API.grpc_modules
 
 Submodules
 ----------
 
-SciXTEMPLATE.API.template\_client module
+SciXCompStat.API.compstat\_client module
 ----------------------------------------
 
-.. automodule:: SciXTEMPLATE.API.template_client
+.. automodule:: SciXCompStat.API.compstat_client
    :members:
    :undoc-members:
    :show-inheritance:
 
-SciXTEMPLATE.API.template\_server module
+SciXCompStat.API.compstat\_server module
 ----------------------------------------
 
-.. automodule:: SciXTEMPLATE.API.template_server
+.. automodule:: SciXCompStat.API.compstat_server
    :members:
    :undoc-members:
    :show-inheritance:
@@ -31,7 +31,7 @@ SciXTEMPLATE.API.template\_server module
 Module contents
 ---------------
 
-.. automodule:: SciXTEMPLATE.API
+.. automodule:: SciXCompStat.API
    :members:
    :undoc-members:
    :show-inheritance:

@@ -1,4 +1,4 @@
-# mimic presence of 'setupy.py' - by reading config from pyproject.toml
+# mimic presence of 'setup.py' - by reading config from pyproject.toml
 
 # we are using ppsetuptools to read values and pass them to setup()
 # however we also have to deal with idiosyncracies of ppsetuptools

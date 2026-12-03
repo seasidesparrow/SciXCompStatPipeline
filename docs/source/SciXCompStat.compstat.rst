@@ -1,4 +1,4 @@
-SciXTEMPLATE.TEMPLATE package
+SciXCompStat.compstat package
 =============================
 
 Subpackages
@@ -7,31 +7,31 @@ Subpackages
 .. toctree::
    :maxdepth: 4
 
-   SciXTEMPLATE.TEMPLATE.base
+   SciXCompStat.compstat.base
 
 Submodules
 ----------
 
-SciXTEMPLATE.TEMPLATE.db module
+SciXCompStat.compstat.db module
 -------------------------------
 
-.. automodule:: SciXTEMPLATE.TEMPLATE.db
+.. automodule:: SciXCompStat.compstat.db
    :members:
    :undoc-members:
    :show-inheritance:
 
-SciXTEMPLATE.TEMPLATE.models module
+SciXCompStat.compstat.models module
 -----------------------------------
 
-.. automodule:: SciXTEMPLATE.TEMPLATE.models
+.. automodule:: SciXCompStat.compstat.models
    :members:
    :undoc-members:
    :show-inheritance:
 
-SciXTEMPLATE.TEMPLATE.template module
+SciXCompStat.compstat.template module
 -------------------------------------
 
-.. automodule:: SciXTEMPLATE.TEMPLATE.template
+.. automodule:: SciXCompStat.compstat.template
    :members:
    :undoc-members:
    :show-inheritance:
@@ -39,7 +39,7 @@ SciXTEMPLATE.TEMPLATE.template module
 Module contents
 ---------------
 
-.. automodule:: SciXTEMPLATE.TEMPLATE
+.. automodule:: SciXCompStat.compstat
    :members:
    :undoc-members:
    :show-inheritance:

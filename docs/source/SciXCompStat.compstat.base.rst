@@ -1,10 +1,10 @@
-SciXTEMPLATE.TEMPLATE.base package
+SciXCompStat.compstat.base package
 ==================================
 
 Module contents
 ---------------
 
-.. automodule:: SciXTEMPLATE.TEMPLATE.base
+.. automodule:: SciXCompStat.compstat.base
    :members:
    :undoc-members:
    :show-inheritance:

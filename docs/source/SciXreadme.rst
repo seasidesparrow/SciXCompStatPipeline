@@ -7,12 +7,12 @@ Setting Up a Development Environment
 
 
 
-.. image:: https://github.com/adsabs/SciXTemplatePipeline/actions/workflows/python_actions.yml/badge.svg
-   :target: https://github.com/adsabs/SciXTemplatePipeline/actions/workflows/python_actions.yml
+.. image:: https://github.com/adsabs/SciXCompStatPipeline/actions/workflows/python_actions.yml/badge.svg
+   :target: https://github.com/adsabs/SciXCompStatPipeline/actions/workflows/python_actions.yml
    :alt: Python CI actions
 
-.. image:: https://coveralls.io/repos/github/adsabs/SciXTemplatePipeline/badge.svg?branch=main
-   :target: https://coveralls.io/github/adsabs/SciXTemplatePipeline?branch=main
+.. image:: https://coveralls.io/repos/github/adsabs/SciXCompStatPipeline/badge.svg?branch=main
+   :target: https://coveralls.io/github/adsabs/SciXCompStatPipeline?branch=main
    :alt: Coverage Status
 
 

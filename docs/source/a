@@ -1,0 +1,5 @@
+mv SciXTEMPLATE.API.grpc_modules.rst SciXCompStat.API.grpc_modules.rst
+mv SciXTEMPLATE.API.rst SciXCompStat.API.rst
+mv SciXTEMPLATE.rst SciXCompStat.rst
+mv SciXTEMPLATE.TEMPLATE.base.rst SciXCompStat.CompStat.base.rst
+mv SciXTEMPLATE.TEMPLATE.rst SciXCompStat.CompStat.rst
